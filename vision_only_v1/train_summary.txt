@@ -1,0 +1,73 @@
+===== Samples per class =====
+gandanhada : 40
+sada       : 40
+gamsahamnida : 40
+joesonghada : 40
+banggeum   : 40
+billida    : 40
+mannada    : 40
+byeongyeong : 40
+
+===== Trainable classes =====
+gandanhada, sada, gamsahamnida, joesonghada, banggeum, billida, mannada, byeongyeong
+
+===== Split result =====
+Train: (248, 60, 158), (248,)
+Val  : (16, 60, 158), (16,)
+Test : (56, 60, 158), (56,)
+
+===== Split metadata =====
+Strategy         : group_session_stratified
+Warning          : Group/session split used to reduce leakage across temporally related samples. Legacy samples without session metadata fall back to coarse index blocks. Incomplete session groups are forced into train and excluded from val/test.
+Group count      : 6
+Session groups   : 6
+Legacy groups    : 0
+Min/class used   : 5
+Split index file : c:\sign_test\nsu-main\vision_only_v1\split_indices.npz
+Sample source file: c:\sign_test\nsu-main\vision_only_v1\sample_sources.json
+Train count      : 248
+Val count        : 16
+Test count       : 56
+Train groups     : 4
+Val groups       : 1
+Test groups      : 1
+
+===== Modal Split =====
+Vision Train: (248, 60, 126)
+Sensor Train: (248, 60, 32)
+Vision Val  : (16, 60, 126)
+Sensor Val  : (16, 60, 32)
+Vision Test : (56, 60, 126)
+Sensor Test : (56, 60, 32)
+
+===== Final metrics =====
+TRAIN Loss        : 0.1791
+TRAIN Accuracy    : 0.9274
+TRAIN Macro F1    : 0.9268
+TRAIN Weighted F1 : 0.9268
+
+VAL Loss          : 0.1914
+VAL Accuracy      : 1.0000
+VAL Macro F1      : 1.0000
+VAL Weighted F1   : 1.0000
+
+TEST Loss         : 0.5042
+TEST Accuracy     : 0.8214
+TEST Macro F1     : 0.8177
+TEST Weighted F1  : 0.8177
+
+===== TEST Classification Report =====
+              precision    recall  f1-score   support
+
+  gandanhada     1.0000    1.0000    1.0000         7
+        sada     1.0000    1.0000    1.0000         7
+gamsahamnida     1.0000    1.0000    1.0000         7
+ joesonghada     1.0000    0.8571    0.9231         7
+    banggeum     0.5556    0.7143    0.6250         7
+     billida     0.6667    0.5714    0.6154         7
+     mannada     1.0000    0.4286    0.6000         7
+ byeongyeong     0.6364    1.0000    0.7778         7
+
+    accuracy                         0.8214        56
+   macro avg     0.8573    0.8214    0.8177        56
+weighted avg     0.8573    0.8214    0.8177        56

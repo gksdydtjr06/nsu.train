@@ -1,0 +1,37 @@
+{
+  "seq_length": 60,
+  "vision_dim": 126,
+  "sensor_dim": 32,
+  "sensor_raw_dim": 26,
+  "sensor_flag_dim": 6,
+  "sensor_flag_names": [
+    "left_detected",
+    "right_detected",
+    "left_held",
+    "right_held",
+    "overlap_flag",
+    "ambiguous_flag"
+  ],
+  "feature_dim": 158,
+  "input_format": "vision_guided_sensor_gate_lstm",
+  "num_classes": 8,
+  "actions": [
+    "gandanhada",
+    "sada",
+    "gamsahamnida",
+    "joesonghada",
+    "banggeum",
+    "billida",
+    "mannada",
+    "byeongyeong"
+  ],
+  "split_strategy": "group_session_stratified",
+  "split_warning": "Group/session split used to reduce leakage across temporally related samples. Legacy samples without session metadata fall back to coarse index blocks. Incomplete session groups are forced into train and excluded from val/test.",
+  "split_group_count": 6,
+  "split_session_group_count": 6,
+  "split_legacy_group_count": 0,
+  "min_samples_per_class": 5,
+  "skipped_actions": {},
+  "split_index_file": "split_indices.npz",
+  "sample_source_file": "sample_sources.json"
+}

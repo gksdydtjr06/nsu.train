@@ -1,0 +1,2882 @@
+[
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gandanhada",
+    "file": "gandanhada_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gandanhada/gandanhada_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "sada",
+    "file": "sada_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/sada/sada_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "gamsahamnida",
+    "file": "gamsahamnida_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/gamsahamnida/gamsahamnida_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "joesonghada",
+    "file": "joesonghada_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/joesonghada/joesonghada_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "banggeum",
+    "file": "banggeum_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/banggeum/banggeum_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "billida",
+    "file": "billida_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/billida/billida_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "mannada",
+    "file": "mannada_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/mannada/mannada_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0000.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0000.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0000_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0001.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0001.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0001_meta.npz",
+    "collect_session_id": "20260402_201106",
+    "group_key": "session::20260402_201106",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0002.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0002.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0002_meta.npz",
+    "collect_session_id": "20260402_202034",
+    "group_key": "session::20260402_202034",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0003.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0003.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0003_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0004.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0004.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0004_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0005.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0005.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0005_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0006.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0006.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0006_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0007.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0007.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0007_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0008.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0008.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0008_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0009.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0009.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0009_meta.npz",
+    "collect_session_id": "20260402_202444",
+    "group_key": "session::20260402_202444",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0010.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0010.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0010_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0011.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0011.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0011_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0012.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0012.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0012_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0013.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0013.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0013_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0014.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0014.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0014_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0015.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0015.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0015_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0016.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0016.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0016_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0017.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0017.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0017_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0018.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0018.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0018_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0019.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0019.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0019_meta.npz",
+    "collect_session_id": "20260402_205454",
+    "group_key": "session::20260402_205454",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0020.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0020.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0020_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0021.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0021.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0021_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0022.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0022.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0022_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0023.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0023.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0023_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0024.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0024.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0024_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0025.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0025.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0025_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0026.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0026.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0026_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0027.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0027.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0027_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0028.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0028.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0028_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0029.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0029.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0029_meta.npz",
+    "collect_session_id": "20260402_214102",
+    "group_key": "session::20260402_214102",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0030.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0030.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0030_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0031.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0031.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0031_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0032.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0032.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0032_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0033.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0033.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0033_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0034.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0034.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0034_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0035.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0035.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0035_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0036.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0036.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0036_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0037.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0037.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0037_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0038.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0038.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0038_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  },
+  {
+    "action": "byeongyeong",
+    "file": "byeongyeong_0039.npy",
+    "path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0039.npy",
+    "meta_path": "c:/sign_test/nsu-main/dataset_fusion_hold_v4_flags/byeongyeong/byeongyeong_0039_meta.npz",
+    "collect_session_id": "20260402_220621",
+    "group_key": "session::20260402_220621",
+    "group_source": "collect_session_id"
+  }
+]
